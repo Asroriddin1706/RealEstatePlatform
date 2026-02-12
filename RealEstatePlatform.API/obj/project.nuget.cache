@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "peo4xNzNdls=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ASRORIDDIN\\Desktop\\LOYIHA\\RealEstatePlatform\\RealEstatePlatform.API\\RealEstatePlatform.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ASRORIDDIN\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\ASRORIDDIN\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
